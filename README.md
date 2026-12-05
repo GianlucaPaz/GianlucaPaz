@@ -95,7 +95,7 @@ Aplicativo Android desenvolvido com foco em educação ambiental e logística re
     alt="Linguagens mais usadas"
     width="43.1%"
     style="vertical-align: middle;"
-    src="./assets/languages-custom.svg?v=1796415814"
+    src="./assets/languages-custom.svg?v=1796500621"
   />
 </p>
 
